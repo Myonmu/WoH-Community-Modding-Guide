@@ -26,7 +26,7 @@ The list can be found here: https://itch.io/t/488011/currently-supported-unicode
 
 The font iself supports many accented characters, and panstasz periodically updates the in-game sheet with new letters. For the most part, common Scandinavian and Romance umlauts/accented letters are supported.
 
-.JN FILE LISTING AS OF 1.0g: 
+.JN FILE LISTING AS OF 1.0g:
 
 woh_addy.jn: Home, City interface, Locations, student gossip lines (Schoolyard), Endgame (Lighthouse).
 woh_chal.jn: Challenges' menu, Endless mode texts, Ending screens, Mystery and game summaries, Cook Book item and Threat Level texts and few misc in-mystery Investigation strings.

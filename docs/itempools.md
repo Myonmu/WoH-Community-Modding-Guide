@@ -1,18 +1,20 @@
+# Itempools List
+
 These lists have their items listed alphabetically and using current in-game items.
 
 All items on the list have been confirmed to drop via respective itempool settings via rigorous custom event testing.
 
-Shop lists are generated when a player starts a playthrough; therefore people without proper achievements won't get certain items (for example, 'hideout' won't give the player an Army Knife if they don't have that item unlocked)
+Shop lists are generated when a player starts a playthrough; therefore people without proper achievements won't get certain items (for example, `hideout` won't give the player an Army Knife if they don't have that item unlocked)
 
-# book
+## `book`
 
-- DUSTY GRIMOIRE 
-- 'FATAL FLORA' 
+- DUSTY GRIMOIRE
+- 'FATAL FLORA'
 - LIBRARY BOOK
 - LIBRARY NOTES
 - OCCULT DIARY
 
-# magicitem
+## `magicitem`
 
 - CORPSE DUST
 - CURSED DOLL
@@ -28,7 +30,7 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - SMALL CANDLE
 - TOME OF ROT
 
-# mask
+## `mask`
 
 - DEMON MASK
 - 'KARUKOSA' MASK
@@ -37,21 +39,22 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - STALKER'S MASK
 - FUNNY MASK
 
-# poor
+## `poor`
 
 - BROKEN BOTTLE
 - EMPTY BOTTLE
 - FLASHLIGHT
 - STEAK KNIFE
 
-# ring
+## `ring`
 
 - NICE RING
 - PATINA RING
 - ROCK RING
 
-# dogshop
-## always available
+## `dogshop`
+
+### Always available
 
 - BACKPACK
 - CAMERA
@@ -63,36 +66,38 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - SEWING KIT
 - STEAK KNIFE
 
-## achievements required
+### Achievements required
 
 - DOG TREATS
 - FOREIGN CIGARETTES
 - MAP
 
-# villagedogshop:
-## always available
+## `villagedogshop`
 
-- BOTTLE \[MILK]
+### Always available
+
+- BOTTLE [MILK]
 - HAPPI COAT
 - HOLY CANDLE
 - LUCKY EARRINGS
 - PRAYER BEADS
 - TAIYAKI
 
-## achievements required
+### Achievements required
 
 - MAP
 - PANCAKES
 
-# vendingshop:
+## `vendingshop`
 
-- BOTTLE \[WATER]
+- BOTTLE [WATER]
 - CIGARETTES
 - ENERGY DRINK
 - SOFT DRINK
 
-# hardwareshop:
-## always available
+## `hardwareshop`
+
+### Always available
 
 - CAN OF ACID
 - CARPENTER HAMMER
@@ -100,7 +105,7 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - FLASHLIGHT
 - SHOVEL
 
-## achievements required
+### Achievements required
 
 - HEAVY DUTY FLASHLIGHT
 - MONKEY WRENCH
@@ -108,8 +113,9 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - FUEL
 - FLARE GUN
 
-# pharmacyshop:
-## always available
+## `pharmacyshop`
+
+### Always available
 
 - BANDAGE
 - EMPTY BOTTLE
@@ -118,15 +124,16 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - SCALPEL
 - SEWING KIT
 
-## achievements required
+### Achievements required
 
 - BONE SAW
 - EXPERIMENTAL DRUG
 - PAIN MEDICATION
 - ARM SLING
 
-# magicshop:
-## always available
+## `magicshop`
+
+### Always available
 
 - CURSED DOLL
 - HOLY CANDLE
@@ -136,7 +143,7 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - RITUAL ROBE
 - RITUAL MASK
 
-## achievements required
+### Achievements required
 
 - CURSED CARTRIDGE
 - GLASS EYE
@@ -144,8 +151,9 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - SMALL CANDLE
 - FUNNY MASK
 
-# hideout:
-## always available
+## `hideout`
+
+### Always available
 
 - BANDAGE
 - CAN OF ACID
@@ -154,7 +162,7 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - MEAT CLEAVER
 - WINE BOTTLE
 
-## achievements required
+### Achievements required
 
 - ARMY KNIFE
 - CURSED CARTRIDGE
@@ -162,6 +170,6 @@ Shop lists are generated when a player starts a playthrough; therefore people wi
 - FOREIGN CIGARETTES
 - HUNTING RIFLE
 
-## WORRYING WRITE-UP mystery required
+### Requires WORRYING WRITE-UP mystery
 
-- HOSPITAL PASS 
+- HOSPITAL PASS

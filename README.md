@@ -1,13 +1,16 @@
-# WoH-Community-Modding-Guide
-Mirror of World of Horror's community modding guide (Haspen's Modding Almanac). 
+# WoH Community Modding Guide
 
-## DISCLAIMER
-I am not Haspen, I am just a humble maintainer. All credits goes to Haspen_8226 and of course, panstasz who made the wonderful game
+Mirror of World of Horror's community modding guide (Haspen's Modding Almanac).
 
-## How to
-Start from  https://github.com/Myonmu/WoH-Community-Modding-Guide/wiki/00-How-To-Install-Mods
+## Disclaimer
 
-Wiki pages on this repository are slightly different from the files commited, for better readability.
-The files commited here are formmated in obsidian markdown format. You could download them and put them in an obsidian vault.
+I am not Haspen, I am just a humble maintainer. All credits goes to Haspen_8226 and of course, panstasz who made the wonderful game.
 
-If you were to find any formatting issue or spelling/phrasing improvements, feel free to commit.
+## Preview
+
+```
+pip install -r requirements.txt
+zensical serve
+```
+
+The site is published with GitHub Actions. After the first workflow run, set GitHub Pages to deploy from **GitHub Actions** (Settings → Pages → Source).

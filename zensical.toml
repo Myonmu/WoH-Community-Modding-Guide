@@ -1,0 +1,58 @@
+[project]
+site_name = "World of Horror Community Modding Guide"
+site_url = "https://myonmu.github.io/WoH-Community-Modding-Guide/"
+docs_dir = "docs"
+nav = [
+  { "Home" = "index.md" },
+  { "Getting started" = [
+    { "Installation" = "installation.md" },
+    { "Introduction" = "introduction.md" },
+  ] },
+  { "Events" = [
+    { "Event files" = "event-files.md" },
+  ] },
+  { "Lists" = [
+    { "Items" = "items.md" },
+    { "Allies" = "allies.md" },
+    { "Curses" = "curses.md" },
+    { "Injuries" = "injuries.md" },
+    { "Spells" = "spells.md" },
+    { "Item pools" = "itempools.md" },
+  ] },
+  { "Enemies" = [
+    { "Enemy files" = "enemies.md" },
+  ] },
+  { "Characters" = [
+    { "Character files" = "characters.md" },
+    { "Perk packs" = "perk-packs.md" },
+  ] },
+  { "Mysteries" = [
+    { "Custom mysteries" = "mysteries.md" },
+  ] },
+  { "Translation" = [
+    { "Language files" = "language-files.md" },
+    { "Translating mods" = "translating-mods.md" },
+  ] },
+]
+
+[project.theme]
+variant = "modern"
+features = [
+  "navigation.sections",
+  "navigation.top",
+  "navigation.path",
+  "content.code.copy",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"

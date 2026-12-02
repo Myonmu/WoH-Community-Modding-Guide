@@ -107,5 +107,5 @@ hunger: the .png file containing art for when your character is afflicted with H
 *for funds, doom, bullets and cigarettes, these must be numerical values; negative values are permitted (although granting negative funds will cause the game to bump FND to 0, because that's how game handles them)
 
 (OPRIONAL) [linked_events]:
-(OPTIONAL) event_a/b/c/d/e: filepath to an event linked to this character (maximum 5). The events MUST be placed in CUSTOM folder, not CHARACTER folder, and the path itself can contain subfolders (so the game doesn't trigger them for any character), excluding root custom folder, for example: "my_char_events\char_event1.ito" (consider reminding your players about this, too)
+(OPTIONAL) event_a/b/c/d/e: filepath to an event linked to this character (maximum 5). The events MUST be placed in CHARACTER folder (in older version, it was custom, which is no longer tied to characters), and the path itself can contain subfolders (so the game doesn't trigger them for any character), excluding root custom folder, for example: "my_char_events\char_event1.ito" (consider reminding your players about this, too). Personally I advise you to keep all your art and events in one subfolder for easier management.
 (OPTIONAL) location_a/b/c/d/e: which location icon will show up when this event is triggered (refer to event Locations for location strings)
